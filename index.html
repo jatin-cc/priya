@@ -11,7 +11,6 @@
 <body>
     <div class="page-shell">
         <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
-
         <header class="site-header">
             <div class="header-inner">
                 <a class="site-logo" href="index.html">
@@ -200,7 +199,7 @@
 
         let rawData = ''
         let productElement = document.getElementById('productsElement')
-        for (let i = 0; i < products_data.length; i++) {
+        for (let i in products_data) {
             rawData += ` <li class="product-card">
                     <img class="product-img"
                         src="${products_data[i].img}"
@@ -220,6 +219,7 @@
         let addToCart = () => {
             cartCount.innerHTML = Number(cartCount.innerHTML) + 1
         }
+
     </script>
 </body>
 
