@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 
-const Home = ({ name, email }) => {
+const Home = () => {
     let [theme, setTheme] = useState(true)
 
 
@@ -11,7 +11,7 @@ const Home = ({ name, email }) => {
     }
     return (
         <div className={theme ? 'light' : 'dark'}>
-            <h1>Hello {name} {email} </h1>
+            <h1>Hello World</h1>
             <button onClick={changeTheme}>CLick</button>
         </div>
     )
