@@ -48,6 +48,15 @@ const Header = () => {
                                 Contact
                             </NavLink>
                         </li>
+                        <li>
+                            <NavLink to='ref' className="nav-link" onClick={closeMenu}>
+                                Use Ref
+                            </NavLink>
+                        </li>  <li>
+                            <NavLink to='effect' className="nav-link" onClick={closeMenu}>
+                                Use Effect
+                            </NavLink>
+                        </li>
                     </ul>
 
                     <a className="nav-cta" onClick={closeMenu}>

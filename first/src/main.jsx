@@ -9,6 +9,8 @@ import Contact from './components/Contact.jsx'
 import Priya from './components/Priya.jsx'
 import Rupali from './components/Rupali.jsx'
 import Jatin from './components/Jatin.jsx'
+import UseRef from './components/UseRef.jsx'
+import UseEffect from './components/UseEffect.jsx'
 
 let router = createBrowserRouter(
   [
@@ -41,6 +43,12 @@ let router = createBrowserRouter(
         {
           path: 'contact',
           element: <Contact />
+        }, {
+          path: 'ref',
+          element: <UseRef />
+        }, {
+          path: 'effect',
+          element: <UseEffect />
         }
       ]
 
