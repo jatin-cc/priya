@@ -39,6 +39,11 @@ const Header = () => {
                             </NavLink>
                         </li>
                         <li>
+                            <NavLink to='add' className="nav-link" onClick={closeMenu}>
+                                Add Todo
+                            </NavLink>
+                        </li>
+                        <li>
                             <NavLink to='About' className="nav-link" onClick={closeMenu}>
                                 About
                             </NavLink>

@@ -1,4 +1,4 @@
-import { Children, StrictMode } from 'react'
+import { Children, StrictMode, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import './index.css'
@@ -11,6 +11,8 @@ import Rupali from './components/Rupali.jsx'
 import Jatin from './components/Jatin.jsx'
 import UseRef from './components/UseRef.jsx'
 import UseEffect from './components/UseEffect.jsx'
+import AddTodo from './components/AddTodo.jsx'
+
 
 let router = createBrowserRouter(
   [
@@ -20,7 +22,11 @@ let router = createBrowserRouter(
       children: [
         {
           index: true,
-          element: <Home />
+          element: <Home todos={todos} />
+        },
+        {
+          path: '/add',
+          element: <AddTodo />
         },
         {
           path: 'about',
@@ -77,6 +83,7 @@ let router = createBrowserRouter(
 //     ],
 //   },
 // ])
+
 
 createRoot(document.getElementById('root')).render(
   <RouterProvider router={router} />

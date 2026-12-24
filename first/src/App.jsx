@@ -5,6 +5,12 @@ import Footer from './components/Footer'
 
 import { Outlet } from 'react-router-dom'
 function App() {
+
+  let [todos, setTodos] = useState([
+
+  ])
+
+
   return (
     <div className="app-shell">
       <Header />

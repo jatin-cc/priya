@@ -1,11 +1,6 @@
 import React, { useRef, useState } from 'react'
 
-const Home = () => {
-    let [todos, setTodos] = useState([
-
-    ])
-    let titleInput = useRef()
-    let dateInput = useRef()
+const Home = ({ todos }) => {
 
 
 
@@ -38,19 +33,7 @@ const Home = () => {
                     <h1>My Todos</h1>
                     <p className="todo-subtitle">Keep track of your daily tasks and deadlines.</p>
                 </div>
-                <form onSubmit={(e) => AddTodoHandler(e)}>
-                    <div>
-                        <label htmlFor="">Title : </label>
-                        <input ref={titleInput} type="text" />
-                    </div>
-                    <div>
-                        <label htmlFor="">Complete By  : </label>
-                        <input ref={dateInput} type="date" />
-                    </div>
-                    <div>
-                        <button>Add Todo</button>
-                    </div>
-                </form>
+
             </div>
 
             {todos.length === 0 ? (
